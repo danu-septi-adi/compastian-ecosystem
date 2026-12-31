@@ -1,0 +1,64 @@
+# ==================== SECRETS, PRIVATE & PROMPT FILES ====================
+.env
+.env.*
+!.env.example
+CREDENTIALS.local.md
+*.local.md
+*.secret.*
+*.pem
+*.key
+*prompt*
+*PROMPT*
+*.prompts.*
+scratch/
+brain/
+.gemini/
+TODO.md
+
+# ==================== PRIVATE BRAND ASSETS REPO ====================
+# Hosted separately as PRIVATE repo: danu-septi-adi/compastian-brand-assets
+brand-assets/
+
+# ==================== NESTED STANDALONE PUBLIC REPOS ====================
+# Cloned via clone-all.ps1 / clone-all.sh (avoids broken submodule gitlinks)
+company-profile-wordpress-mysql/
+customer-portal-nextjs-ts/
+admin-dashboard-react-ts/
+product-catalog-nestjs-mongodb/
+ai-analytics-fastapi-clickhouse-redis/
+integration-search-go-gin-elasticsearch-redis/
+reporting-api-aspnet-core-postgresql/
+erp-core-laravel-postgresql-mysql/
+commerce-engine-springboot-postgresql-mysql/
+event-realtime-rust-tokio-redis-clickhouse/
+platform-infra-docker-kong-rabbitmq/
+
+# ==================== OS, EDITORS & BUILD BLOAT ====================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+dist/
+build/
+.next/
+out/
+coverage/
+vendor/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+target/
+*.class
+*.jar
+*.exe
+bin/
+obj/
+*.tsbuildinfo
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.log
+logs/
+wflogs/

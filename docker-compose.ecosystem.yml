@@ -1,0 +1,18 @@
+name: compastian-ecosystem
+
+# Unified Big Project Compose — connects ALL 11 standalone repos over shared network `compastian_mesh`.
+# Step 1: docker network create compastian_mesh
+# Step 2: docker compose -f docker-compose.ecosystem.yml --profile core --profile data-polyglot up -d
+
+include:
+  - ./platform-infra-docker-kong-rabbitmq/docker-compose.yml
+  - ./company-profile-wordpress-mysql/docker-compose.yml
+  - ./admin-dashboard-react-ts/docker-compose.yml
+  - ./customer-portal-nextjs-ts/docker-compose.yml
+  - ./erp-core-laravel-postgresql-mysql/docker-compose.yml
+  - ./product-catalog-nestjs-mongodb/docker-compose.yml
+  - ./commerce-engine-springboot-postgresql-mysql/docker-compose.yml
+  - ./reporting-api-aspnet-core-postgresql/docker-compose.yml
+  - ./ai-analytics-fastapi-clickhouse-redis/docker-compose.yml
+  - ./integration-search-go-gin-elasticsearch-redis/docker-compose.yml
+  - ./event-realtime-rust-tokio-redis-clickhouse/docker-compose.yml
