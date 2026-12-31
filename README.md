@@ -1,5 +1,7 @@
 # Compastian Group — Unified Polyglot Ecosystem (`compastian-ecosystem`)
 
+**[English](./README.md) · [Bahasa Indonesia](./README.id.md)**
+
 ![Compastian Group](https://img.shields.io/badge/Compastian%20Group-All--in--One%20Ecosystem-FF6A1A)
 ![Repositories](https://img.shields.io/badge/Public%20Repos-11-10B981)
 ![Microservices](https://img.shields.io/badge/Microservices-19-FFB020)
